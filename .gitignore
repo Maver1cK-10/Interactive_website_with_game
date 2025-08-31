@@ -1,0 +1,15 @@
+# Ignore environment & build files
+.env
+node_modules/
+dist/
+*.log
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Ignore compiled or cache files
+__pycache__/
+*.pyc

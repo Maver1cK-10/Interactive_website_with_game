@@ -1,0 +1,170 @@
+[14:33:45] Command: servo_1_open -> [ERROR] could not open port 'COM3': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+[14:33:47] Command: servo_2_open -> [ERROR] could not open port 'COM3': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+[14:33:48] Command: servo_1_open -> [ERROR] could not open port 'COM3': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+[14:33:48] Command: servo_2_open -> [ERROR] could not open port 'COM3': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+[14:33:50] Command: servo_1_open -> [ERROR] could not open port 'COM3': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+[14:33:51] Command: servo_2_open -> [ERROR] could not open port 'COM3': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+[14:33:51] Command: servo_1_open -> [ERROR] could not open port 'COM3': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+[14:33:51] Command: servo_2_open -> [ERROR] could not open port 'COM3': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+[14:33:52] Command: servo_1_close -> [ERROR] could not open port 'COM3': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+[14:33:52] Command: servo_2_close -> [ERROR] could not open port 'COM3': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+[14:33:56] Command: servo_1_open -> [ERROR] could not open port 'COM3': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+[14:34:18] Command: servo_1_open -> [ERROR] could not open port 'COM3': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+[14:34:19] Command: servo_2_open -> [ERROR] could not open port 'COM3': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+[14:34:20] Command: servo_1_open -> [ERROR] could not open port 'COM3': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+[14:34:20] Command: servo_2_open -> [ERROR] could not open port 'COM3': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+[14:34:20] Command: servo_1_close -> [ERROR] could not open port 'COM3': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+[14:34:20] Command: servo_2_close -> [ERROR] could not open port 'COM3': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+[14:41:08] Command: servo_1_open -> [ERROR] could not open port 'COM3': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+[14:41:11] Command: servo_2_open -> [ERROR] could not open port 'COM3': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+[14:42:29] Command: servo_1_open -> [ERROR] 'utf-8' codec can't decode byte 0xe8 in position 0: unexpected end of data
+[14:42:31] Command: servo_2_open -> Received: servo_2_open
+[14:42:36] Command: servo_2_open -> Received: servo_2_open
+[14:42:43] Command: servo_1_open -> Received: sero_1_open
+[14:42:43] Command: servo_2_open -> Received: servo_2_open
+[14:42:45] Command: servo_1_open -> Received: servo_1_open
+[14:42:45] Command: servo_2_open -> Received: servo_2_open
+[14:42:47] Command: servo_1_close -> Received: sero_1_close
+[14:42:47] Command: servo_2_close -> Received: servo_2_close
+[14:43:55] Command: servo_1_open -> Received: sevo_1_open
+[14:43:58] Command: servo_2_open -> Received: servo_open
+[14:44:01] Command: servo_1_open -> Received: servo_1_open
+[14:44:01] Command: servo_2_open -> Received: servo_2_open
+[14:44:07] Command: servo_1_close -> [ERROR] 'utf-8' codec can't decode byte 0xeb in position 14: invalid continuation byte
+[14:44:08] Command: servo_2_close -> Received: servo_2_close
+[14:44:09] Command: servo_1_open -> Received: servo_1_open
+[14:44:09] Command: servo_2_open -> Received: servo_2_ope
+[14:44:11] Command: servo_1_close -> Received: servo_1_close
+[14:44:11] Command: servo_2_close -> Received: servo_2_close
+[14:44:12] Command: servo_1_open -> Received: servo_1_open
+[14:44:12] Command: servo_2_open -> Received: servo_2_open
+[14:44:14] Command: servo_1_close -> Received: servo_1_close
+[14:44:14] Command: servo_2_close -> Received: servo_2_close
+[14:44:16] Command: servo_1_open -> Received: servo_1_open
+[14:44:16] Command: servo_2_open -> Received: servo_2_open
+[14:44:18] Command: servo_2_open -> Received: servo_2_open
+[14:44:20] Command: servo_1_close -> Received: servo_1_close
+[14:44:21] Command: servo_2_close -> Received: servo_2_close
+[14:44:22] Command: servo_1_close -> Received: servo_1_close
+[14:44:22] Command: servo_2_close -> Received: servo_2_close
+[14:44:24] Command: servo_1_open -> Received: servo_1_open
+[14:44:24] Command: servo_2_open -> Received: servo_2_open
+[14:44:26] Command: servo_1_close -> Received: servo_1_close
+[14:44:26] Command: servo_2_close -> Received: servo_2_close
+[14:44:27] Command: servo_1_close -> Received: servo_1_close
+[14:44:27] Command: servo_2_close -> Received: servo_2_close
+[14:44:28] Command: servo_1_open -> Received: servo_1_open
+[14:44:28] Command: servo_2_open -> Received: servo_2_open
+[14:44:29] Command: servo_1_close -> Received: servo_1_close
+[14:44:29] Command: servo_2_close -> Received: servo_2_close
+[14:44:32] Command: servo_2_open -> Received: servo_2_open
+[14:44:33] Command: servo_1_close -> Received: servo_1_close
+[14:44:33] Command: servo_2_close -> Received: servo_2_close
+[14:44:35] Command: servo_1_open -> Received: servo_1_open
+[14:44:36] Command: servo_1_close -> Received: servo_1_close
+[14:44:36] Command: servo_2_close -> Received: servo_2_close
+[14:48:36] Command: servo_1_open -> Received: servo_1_open
+[14:48:37] Command: servo_1_close -> Received: servo_1close
+[14:48:38] Command: servo_2_close -> Received: servo_2_close
+[14:48:38] Command: servo_2_open -> Received: servo_2_open
+[14:48:40] Command: servo_1_close -> Received: servo_1_close
+[14:48:40] Command: servo_2_close -> Received: servo_2_close
+[14:48:41] Command: servo_1_open -> Received: servo_1_open
+[14:48:41] Command: servo_2_open -> Received: servo_2_open
+[14:48:42] Command: servo_1_close -> Received: servo_1_close
+[14:48:42] Command: servo_2_close -> Received: servo_2_close
+[14:51:30] Command: servo_1_open -> Received: servo_1_open
+[14:51:31] Command: servo_2_open -> Received: servo_2_open
+[14:51:32] Command: servo_1_open -> Received: servo_1_open
+[14:51:32] Command: servo_2_open -> Received: servo_2_open
+[14:51:33] Command: servo_1_close -> Received: servo_1_close
+[14:51:33] Command: servo_2_close -> Received: servo_2_close
+[14:51:34] Command: servo_1_open -> Received: servo_1_open
+[14:51:34] Command: servo_2_open -> Received: servo_2_open
+[14:51:35] Command: servo_1_close -> Received: servo_1_close
+[14:51:35] Command: servo_2_close -> Received: servo_2_close
+[15:07:54] Command: servo_1_open -> [ERROR] could not open port 'COM4': FileNotFoundError(2, 'The system cannot find the file specified.', None, 2)
+[15:08:01] Command: servo_1_open -> Received: servo_1_open
+[15:08:03] Command: servo_2_open -> Received: servo_2_pen
+[15:08:04] Command: servo_1_open -> Received: servo_1_open
+[15:08:04] Command: servo_2_open -> Received: servo_2_open
+[15:08:05] Command: servo_1_close -> Received: srvo_1_close
+[15:08:05] Command: servo_2_close -> Received: servo_2_close
+[15:08:07] Command: servo_1_open -> Received: servo_1_open
+[15:08:07] Command: servo_2_open -> Received: servo_2_open
+[15:08:09] Command: servo_1_close -> Received: sero_1_close
+[15:08:09] Command: servo_2_close -> Received: servo_2_close
+[15:08:11] Command: servo_1_open -> Received: servo_1_ope
+[15:08:11] Command: servo_2_open -> Received: servo_2_open
+[15:08:12] Command: servo_1_close -> Received: serv_1_close
+[15:08:12] Command: servo_2_close -> Receved: servo_2_close
+[15:29:36] Command: servo_1_open -> Received: servo_1_open
+[15:29:37] Command: servo_2_open -> Received: sNٽ}2_open
+[15:29:38] Command: servo_1_close -> Received: servo_1_close
+[15:29:38] Command: servo_2_close -> Received: servo_2_close
+[15:29:40] Command: servo_1_open -> Received: servo_1_open
+[15:29:40] Command: servo_2_open -> Received: servo_2_open
+[15:29:41] Command: servo_1_close -> Received: servo_1_close
+[15:29:41] Command: servo_2_close -> Received: servo_2_close
+[16:01:59] Command: servo_1_open -> [ERROR] 'utf-8' codec can't decode byte 0xc1 in position 17: invalid start byte
+[16:01:59] Command: servo_2_open -> [ERROR] 'utf-8' codec can't decode byte 0x91 in position 6: invalid start byte
+[16:02:01] Command: servo_1_open -> Received: servo_1_open
+[16:02:01] Command: servo_2_open -> Received: servo_2_open
+[16:02:02] Command: servo_1_close -> Received: servo_1close
+[16:02:02] Command: servo_2_close -> Received: servo_2_close
+[16:02:03] Command: servo_1_open -> Received: servo_1_open
+[16:02:03] Command: servo_2_open -> Received: servo_2_open
+[16:02:04] Command: servo_1_close -> Received: servo_1_close
+[16:02:04] Command: servo_2_close -> Received: servo_2_close
+[16:05:37] Command: robot_motion -> Initiated robotic movement
+[16:05:50] Command: robot_motion -> Initiated robotic movement
+[16:05:57] Command: servo_1_close -> Received: servo_1_close
+[16:05:57] Command: servo_2_close -> Received: servo_2_close
+[16:05:58] Command: servo_1_open -> Received: servo_1_pen
+[16:05:58] Command: servo_2_open -> Received: servo_2_open
+[16:05:59] Command: servo_1_close -> Received: serv_1_close
+[16:05:59] Command: servo_2_close -> Received: servo_2_close
+[16:06:00] Command: robot_motion -> Initiated robotic movement
+[16:06:07] Command: servo_1_open -> Receved: servo_1_open
+[16:06:08] Command: servo_1_open -> Received: servo_1_open
+[16:06:08] Command: servo_2_open -> Received: servo_2_open
+[16:06:09] Command: servo_1_close -> Received: servo_1_close
+[16:06:09] Command: servo_2_close -> Received: servo_2_close
+[16:06:10] Command: servo_2_open -> Received: servo_2_open
+[16:06:12] Command: servo_1_close -> Received: servo_1_close
+[16:06:12] Command: servo_2_close -> Received: servo_2_close
+[16:06:13] Command: servo_1_open -> Received: servo_1_open
+[16:06:13] Command: servo_2_open -> Received: servo_2_open
+[16:06:14] Command: servo_1_close -> Received: servo_1_clos
+[16:06:14] Command: servo_2_close -> Received: servo_2_close
+[16:06:14] Command: servo_1_open -> Received: servo_1_open
+[16:06:14] Command: servo_2_open -> Received: servo_2_open
+[16:06:15] Command: servo_1_close -> Received: servo_1_close
+[16:06:15] Command: servo_2_close -> Received: servo_2_close
+[16:06:15] Command: servo_1_open -> Received: servo_1_open
+[16:06:15] Command: servo_2_open -> Received: servo_2_open
+[16:06:15] Command: servo_1_close -> Received: servo_1_close
+[16:06:15] Command: servo_2_close -> Received: servo_2_close
+[16:06:16] Command: servo_1_open -> Received: servo_1_open
+[16:06:16] Command: servo_2_open -> Received: servo_2_open
+[16:06:16] Command: servo_1_close -> Received: servo_1_close
+[16:06:16] Command: servo_2_close -> Received: servo_2_close
+[16:06:16] Command: servo_2_open -> Receivd: servo_2_open
+[16:06:17] Command: servo_1_open -> Received: servo_1_open
+[16:06:17] Command: servo_2_open -> Received: servo_2_open
+[16:06:18] Command: servo_1_close -> Received: servo_1_close
+[16:06:18] Command: servo_2_close -> Received: servo_2_close
+[16:06:18] Command: servo_1_open -> Received: servo_1_open
+[16:06:18] Command: servo_2_open -> Received: servo_2_open
+[16:06:18] Command: servo_1_close -> Received: servo_1_close
+[16:06:18] Command: servo_2_close -> Received: servo_2_close
+[16:06:19] Command: servo_1_open -> Received: servo_1_open
+[16:06:19] Command: servo_2_open -> Received: servo_2_open
+[16:06:19] Command: servo_1_close -> Received: servo_1_close
+[16:06:19] Command: servo_2_close -> Received: servo_2_close
+[16:06:19] Command: servo_1_close -> Received: servo_1_close
+[16:06:19] Command: servo_2_close -> Received: servo_2_close
+[16:06:20] Command: servo_1_close -> Received: servo_1_close
+[16:06:20] Command: servo_2_close -> Received: servo_2_close
+[16:06:20] Command: servo_1_close -> Received: servo_1_close
+[16:06:20] Command: servo_2_close -> Received: servo_2_close
